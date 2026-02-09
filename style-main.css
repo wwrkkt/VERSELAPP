@@ -1,0 +1,261 @@
+/* Общие стили для главной страницы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f7f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка сайта */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo i {
+    font-size: 2.2rem;
+    color: #d4a574;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    color: #3a2c1c;
+    font-weight: 600;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5a4a3a;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #f5efe8;
+    color: #3a2c1c;
+}
+
+nav a.active {
+    background-color: #d4a574;
+    color: white;
+}
+
+/* Герой секция */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin: 50px 0;
+    padding: 30px 0;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    color: #3a2c1c;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #5a4a3a;
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Введение */
+.intro {
+    text-align: center;
+    margin: 60px 0;
+    padding: 0 20px;
+}
+
+.intro h2 {
+    font-size: 2.2rem;
+    color: #3a2c1c;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #5a4a3a;
+}
+
+/* Категории посуды */
+.categories {
+    margin: 60px 0;
+}
+
+.category {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.category.reverse {
+    direction: rtl;
+}
+
+.category.reverse .category-content {
+    direction: ltr;
+}
+
+.category-img img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-content h3 {
+    font-size: 1.8rem;
+    color: #3a2c1c;
+    margin-bottom: 15px;
+}
+
+.category-content p {
+    color: #5a4a3a;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.category-content ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.category-content li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    color: #5a4a3a;
+}
+
+.category-content li:last-child {
+    border-bottom: none;
+}
+
+/* Подвал */
+footer {
+    background-color: #3a2c1c;
+    color: #f5efe8;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content p {
+    margin-bottom: 10px;
+}
+
+.footer-content p:last-child {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Адаптивность */
+@media (max-width: 992px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+    
+    .materials {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .category {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .category.reverse {
+        direction: ltr;
+    }
+    
+    .materials {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+    
+    .intro h2, .materials-section h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    .hero-image img {
+        height: 250px;
+    }
+}

@@ -1,0 +1,263 @@
+/* Общие стили для страницы об уходе */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f5f9;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка сайта */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo i {
+    font-size: 2.2rem;
+    color: #4a9cc9;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5a6c7d;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #e8f4fc;
+    color: #2c3e50;
+}
+
+nav a.active {
+    background-color: #4a9cc9;
+    color: white;
+}
+
+/* Герой секция */
+.hero-care {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin: 50px 0;
+    padding: 30px 0;
+}
+
+.hero-text h2 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    color: #5a6c7d;
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Введение */
+.intro-care {
+    text-align: center;
+    margin: 60px 0;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.intro-care h2 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.intro-care p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #5a6c7d;
+}
+
+/* Советы по уходу */
+.care-tips {
+    margin: 60px 0;
+}
+
+.tip {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.tip.reverse {
+    direction: rtl;
+}
+
+.tip.reverse .tip-content {
+    direction: ltr;
+}
+
+.tip-img img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tip-content h3 {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tip-content h3 i {
+    color: #4a9cc9;
+}
+
+.tip-content p {
+    color: #5a6c7d;
+    line-height: 1.7;
+    font-size: 1.05rem;
+}
+
+/* Секция хранения */
+.storage-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    margin: 80px 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.storage-content h2 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.storage-content p {
+    color: #5a6c7d;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.storage-tips {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.storage-tip {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: #f0f7ff;
+    border-radius: 8px;
+}
+
+.storage-tip i {
+    font-size: 1.5rem;
+    color: #4a9cc9;
+    flex-shrink: 0;
+}
+
+.storage-tip p {
+    margin: 0;
+    color: #2c3e50;
+    font-weight: 500;
+}
+
+.storage-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Подвал */
+footer {
+    background-color: #2c3e50;
+    color: #e8f4fc;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-content p {
+    margin-bottom: 10px;
+}
+
+.footer-content p:last-child {
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
